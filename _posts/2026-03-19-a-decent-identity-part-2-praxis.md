@@ -13,7 +13,7 @@ comments: true
 share: true
 related: true
 toc: true
-description: "This essay outlines a set of short- and medium-term goals for how activitypub and atproto could optimize their identity systems for user agency and good governance."
+description: "Where do today's and tomorrow's `open social` protocols really differ, and what do those differences cost? How could both be improved?"
 excerpt: "This essay outlines a set of short- and medium-term goals for how activitypub and atproto could optimize their identity systems for user agency and good governance."
 image: /assets/images/too_long.png
 defaults:

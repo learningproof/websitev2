@@ -13,8 +13,8 @@ comments: true
 share: true
 related: true
 toc: true
-description: "This essay outlines a set of capabilities and goals comprising decent social computing and then establishes a framework for assessing how well an ecosystem's identity system supports those goals and capabilities."
-excerpt: "This essay outlines a set of capabilities and goals comprising decent social computing and then establishes a framework for assessing how well an ecosystem's identity system supports those goals and capabilities."
+description: "What are the identity of decent social computing? Where do platforms end and protocols actually being?"
+excerpt: "What identity affordances enable decentralized social computing ecosystems to flourish on top, i.e., what capabilities most maximize user agency and ecosystem resilience?"
 image: /assets/images/too_long.png
 defaults:
   # _posts
