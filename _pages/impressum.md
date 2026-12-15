@@ -11,27 +11,30 @@ og_image: "/assets/images/banner2.jpg"
 
 #### Disclosures in accordance with § 5 TMG
 
-#### Company Name: 
+#### Company Name
+
 learningProof UG (haftungsbeschränkt)
 
-#### Address: 
+#### Address
+
 Kiefholzstraße Neun
 12435 Berlin
 Germany
 
 #### Contact
+
 Email: legal@learningproof.xyz
-Website: https://www.learningproof.xyz
+Website: you are here
 
 Company Registration / Register Court
 Registry court: Amtsgericht Berlin (Charlottenburg)
 
-#### Register number: 
+#### Magic Numbers
 
 * HRB 222871 B
 * USt-IdNr: DE 3624902298
 * MWSt-Nr: DE 339336615
-~~~~
-#### Managing Directors
+
+#### Managing Director
+
 Juan Caballero (Berlin)
-Balázs Nemethi (Berlin)
